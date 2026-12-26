@@ -1,8 +1,17 @@
-The "Project Overview" Sentence
-A modern, responsive weather dashboard built with vanilla JavaScript that provides real-time local weather insights, including temperature, humidity, and atmospheric conditions.
+# WeatherNow
 
-The "Technical Implementation" Sentence
-This application leverages the OpenWeatherMap API through asynchronous Fetch requests to retrieve live data, utilizing ES6+ features like async/await and object destructuring for efficient data handling.
+A small weather page in plain HTML, CSS and JavaScript. Type an Indian city to see its current temperature, conditions, humidity, wind speed and sunrise time.
 
-The "Features" Sentence
-Key features include dynamic UI updates based on city searches, automated conversion of Unix timestamps into human-readable sunrise times, and a polished design using CSS3 linear gradients and Flexbox.
+It practises `fetch`, `async`/`await`, destructuring and updating the page from an API response. Data comes from [OpenWeatherMap](https://openweathermap.org/api).
+
+## Run it
+
+1. Get a free API key from OpenWeatherMap.
+2. Put it in `API_KEY` at the top of `script.js`.
+3. Open `index.html` in a browser.
+
+## Limitations
+
+- Searches are limited to India (`,IN` in the request).
+- The key sits in browser code, where any visitor can read it. A public version should call the API through a small server.
+- Sunrise is shown in the viewer's time zone.
